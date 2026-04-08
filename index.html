@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Adi 🎂</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  background: linear-gradient(-45deg, #ff4d6d, #ff9a9e, #fad0c4, #ffdde1);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* FONDO ANIMADO */
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* LIBRO */
+.book {
+  width: 90%;
+  max-width: 650px;
+  height: 85vh;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+/* PAGINAS */
+.page {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 40px;
+  box-sizing: border-box;
+  color: white;
+  text-align: center;
+  opacity: 0;
+  transform: scale(0.9) translateX(100%);
+  transition: 0.7s;
+  overflow-y: auto;
+}
+
+.page.active {
+  opacity: 1;
+  transform: scale(1) translateX(0);
+}
+
+.page.prev {
+  transform: translateX(-100%);
+}
+
+/* TEXTO */
+h1 {
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1.05em;
+}
+
+/* FLECHAS MEJORADAS */
+.nav {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 25px;
+}
+
+.nav button {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(145deg, #ff4d6d, #ff1f4b);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 
+    0 0 15px rgba(255,77,109,0.8),
+    inset 0 0 10px rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+}
+
+/* HOVER PRO */
+.nav button:hover {
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: 
+    0 0 25px rgba(255,77,109,1),
+    0 0 40px rgba(255,77,109,0.7);
+}
+
+/* ICONOS */
+.nav button span {
+  display: inline-block;
+  transform: translateY(2px);
+}
+
+/* BOTON SORPRESA */
+.sorpresa-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+/* SORPRESA */
+#sorpresa {
+  opacity: 0;
+  transition: 1s;
+}
+
+#sorpresa.show {
+  opacity: 1;
+}
+
+/* CORAZONES */
+.heart {
+  position: absolute;
+  bottom: -20px;
+  animation: floatUp 6s linear infinite;
+  font-size: 18px;
+}
+
+@keyframes floatUp {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-100vh); opacity: 0;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="book">
+
+  <!-- PAGINA 1 -->
+  <div class="page active">
+    <h1>🎂 Feliz cumpleaños, Adi</h1>
+    <p>Hoy es tu día ❤️</p>
+  </div>
+
+  <!-- PAGINA 2 -->
+  <div class="page">
+    <h1>Algo que quiero decirte</h1>
+    <p>
+      No soy perfecto expresándome, aun carezco de muchas cosas,<br>
+      pero quería hacer algo diferente para ti hoy, en un dia tan especial y hermoso para los 2.
+    </p>
+  </div>
+
+  <!-- PAGINA 3 -->
+  <div class="page">
+    <h1>Lo que valoro de ti</h1>
+    <p>
+      Esta sera una enorme pero linda lista <br>
+      • Tu forma de ser<br>
+      • Cómo haces las cosas a tu manera<br>
+      • Tu forma de ver el mundo<br>
+      • Lo auténtica que eres<br>
+      • El como a pesar de todo aun no haz renunciado a mi<br>
+      • Definitivamente tu humor<br>
+      • La manera en la que siempre mejoras mi dia<br>
+      • Tu hermosa sonrisa <br>
+      • El como siempre me haces sentir amado<br>
+      • Tus apodos<br>
+      • Siempre me animas y me mejoras como hombre<br>
+      • Eres todo lo que simpre soñe<br>
+      • Eres una oracion respondida<br>
+      • Nuestra hermosa conexion<br>
+      • El como haces sonreir a mi alma<br>
+      • Has sido la primera en tantas cosas<br>
+      • Tu fe y fidelidad hacia Dios<br>
+      • TODO DE TIIIIIIIII
+    </p>
+  </div>
+
+  <!-- PAGINA 4 -->
+  <div class="page">
+    <h1>Momentos</h1>
+    <p>
+      Hay tantos momentos inolvidables que habitan dentro de mi <br>
+      recuerdos de vivencias a tu lado. Si me preguntaras en unos años <br>
+      sin duda seguiria recordando ese hermoso 29 de agosto de 2025 <br>
+      en donde nos conocimos, en donde todo comenzo, en donde lo soñado <br>
+      se volvio vivido, sin duda alguna adi haz dejado una marca imborrable <br>
+      en mi vida, no solo me haz mejorado como persona sino tambien como hombre. <br>
+      Hay tantas cosas que quisiera recordar hasta morir, un ejemplo seria esa <br>
+      linda y hermosa sonrisa que mas que derretir mi corazon derritio mi alma <br>
+      ese 5 de septiembre donde por primera vez te dedique lo que mas amo <br>
+      es decir mi baile, mi danza, en donde mi sonrisa iba dirigida hacia ti. <br>
+      Aun sigo sin olvidar cualquier pequeño detalle que tenga que ver contigo <br>
+      aun recuerdo cuando el 30 de diciembre ese bus se atraso pero aun asi viniste <br>
+      a pesar de la dificultad nos vimos y nos deseamos un feliz año con un abrazo. <br>
+      Sigo sin olvidar aquel momento en donde me di cuenta de que habia comenzado <br>
+      a amarte, esos dias donde te extrañe mas que a nada. Todos esos Momentos <br>
+      en donde te sentia junto a mi aunque tu estuvieras tan lejos de mi yo te sentia <br> 
+      tan pero tan cerca mi adi, todos esos poemas, versos, escritos que hice pensando <br>
+      en ti, en fin amo volverte a vivir mi linda adi.
+    </p>
+  </div>
+
+  <!-- PAGINA 5 -->
+  <div class="page">
+    <h1>Hoy</h1>
+    <p>
+      No sé qué venga después,<br><br>
+      pero hoy solo quiero que sonrías.<br><br>
+      Feliz cumpleaños ❤️
+    </p>
+
+    <button class="sorpresa-btn" onclick="mostrarSorpresa()">🎁 Abrir sorpresa</button>
+
+    <div id="sorpresa">
+      <p style="margin-top:20px;">
+        Oye amada mia, amor mio <br>
+        ¿Podrías por favor decirme que me has hecho? <br>
+        No lo entiendo, mas alla de sentír <br>
+        Contigo comencé a vivir<br><br>
+
+        Es absurdo, lo se, es incoherente de por menos <br>
+        Pero es la realidad, es toda mi sinceridad <br>
+        Viví 17 años, pero en el cálido abrazo de tu amor <br>
+        Descubrí lo que en verdad significaba estar vivo  <br><br>
+
+        Asi que dime, ¿De que otra forma podria amarte? <br>
+        Mas que de esta, sin reparos, sin cadenas, sin limites <br>
+        sin miedos <br>
+        ¿De que otra forma podría amarte cuando eres todo para mi? <br><br>
+
+        Te amo, te amo mas de lo qu3 podría expresar en mil palabras, <br>
+        en mis poemas, en mil libros, en mil escritos<br>
+        En mil años, en mil vidas, <br>
+        yo te amaría con todo lo que soy, no con lo que finjo ser
+      </p>
+    </div>
+  </div>
+
+  <!-- FLECHAS -->
+  <div class="nav">
+    <button onclick="prevPage()"><span>⬅</span></button>
+    <button onclick="nextPage()"><span>➡</span></button>
+  </div>
+
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+
+function showPage(index) {
+  pages.forEach((page, i) => {
+    page.classList.remove("active", "prev");
+
+    if (i === index) {
+      page.classList.add("active");
+    } else if (i < index) {
+      page.classList.add("prev");
+    }
+  });
+}
+
+function nextPage() {
+  if (currentPage < pages.length - 1) {
+    currentPage++;
+    showPage(currentPage);
+  }
+}
+
+function prevPage() {
+  if (currentPage > 0) {
+    currentPage--;
+    showPage(currentPage);
+  }
+}
+
+function mostrarSorpresa() {
+  document.getElementById("sorpresa").classList.add("show");
+}
+
+/* CORAZONES */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+
+
+</body>
+</html>
